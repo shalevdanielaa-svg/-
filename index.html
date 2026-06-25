@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPUS - חנות שעונים יוקרה</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">TEMPUS</div>
+            <nav class="nav">
+                <a href="#home">בית</a>
+                <a href="#collection">קולקציה</a>
+                <a href="#about">אודות</a>
+                <a href="#contact">צור קשר</a>
+            </nav>
+            <div class="cart-icon" title="עגלת קניות">🛒</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>הזמן הוא אומנות</h1>
+            <p class="hero-subtitle">שעונים בעבודת יד מעוצבים להנציח כל רגע</p>
+            <button class="cta-button" onclick="document.getElementById('collection').scrollIntoView({behavior: 'smooth'})">גלה את הקולקציה</button>
+        </div>
+        <div class="hero-visual">
+            <div class="rotating-circle"></div>
+            <div class="center-dot"></div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection">
+        <div class="container">
+            <div class="section-header">
+                <h2>קולקציה בחירה</h2>
+                <p class="section-subtitle">6 טיפוסים של זהב וקלאסיקה</p>
+            </div>
+            
+            <div class="watches-grid">
+                <!-- Watch 1 -->
+                <div class="watch-card">
+                    <div class="watch-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%)"></div>
+                    <div class="watch-info">
+                        <h3>מידיום אלגנט</h3>
+                        <p class="watch-desc">שעון קלאסי בעור שחור וזהב</p>
+                        <div class="specs">
+                            <span>קוטר: 40 מ"מ</span>
+                            <span>זהב צהוב</span>
+                        </div>
+                        <span class="price">₪2,500</span>
+                        <button class="add-to-cart">הוסף לעגלה</button>
+                    </div>
+                </div>
+
+                <!-- Watch 2 -->
+                <div class="watch-card">
+                    <div class="watch-image" style="background: linear-gradient(135deg, #8B7355 0%, #A0826D 100%)"></div>
+                    <div class="watch-info">
+                        <h3>אוטומטי ברונזה</h3>
+                        <p class="watch-desc">שעון עם תנועה אוטומטית, מקרה ברונזה</p>
+                        <div class="specs">
+                            <span>קוטר: 42 מ"מ</span>
+                            <span>ברונזה כהה</span>
+                        </div>
+                        <span class="price">₪3,200</span>
+                        <button class="add-to-cart">הוסף לעגלה</button>
+                    </div>
+                </div>
+
+                <!-- Watch 3 -->
+                <div class="watch-card">
+                    <div class="watch-image" style="background: linear-gradient(135deg, #C0C0C0 0%, #D3D3D3 100%)"></div>
+                    <div class="watch-info">
+                        <h3>כסף מדויק</h3>
+                        <p class="watch-desc">שעון כסף סטרלינג עם דיוק גבוה</p>
+                        <div class="specs">
+                            <span>קוטר: 38 מ"מ</span>
+                            <span>כסף סטרלינג</span>
+                        </div>
+                        <span class="price">₪4,100</span>
+                        <button class="add-to-cart">הוסף לעגלה</button>
+                    </div>
+                </div>
+
+                <!-- Watch 4 -->
+                <div class="watch-card">
+                    <div class="watch-image" style="background: linear-gradient(135deg, #D4AF37 0%, #E6C200 100%)"></div>
+                    <div class="watch-info">
+                        <h3>זהב יוקרה</h3>
+                        <p class="watch-desc">שעון זהב 18 קראט עם יהלומים</p>
+                        <div class="specs">
+                            <span>קוטר: 36 מ"מ</span>
+                            <span>זהב 18K</span>
+                        </div>
+                        <span class="price">₪8,900</span>
+                        <button class="add-to-cart">הוסף לעגלה</button>
+                    </div>
+                </div>
+
+                <!-- Watch 5 -->
+                <div class="watch-card">
+                    <div class="watch-image" style="background: linear-gradient(135deg, #1C1C1C 0%, #3A3A3A 100%)"></div>
+                    <div class="watch-info">
+                        <h3>ספורט שחור</h3>
+                        <p class="watch-desc">שעון ספורט עמיד בימים עד 300 מטר</p>
+                        <div class="specs">
+                            <span>קוטר: 44 מ"מ</span>
+                            <span>כל שחור</span>
+                        </div>
+                        <span class="price">₪1,800</span>
+                        <button class="add-to-cart">הוסף לעגלה</button>
+                    </div>
+                </div>
+
+                <!-- Watch 6 -->
+                <div class="watch-card">
+                    <div class="watch-image" style="background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%)"></div>
+                    <div class="watch-info">
+                        <h3>קלאסי כחול</h3>
+                        <p class="watch-desc">שעון כחול עם חוגה לבנה</p>
+                        <div class="specs">
+                            <span>קוטר: 40 מ"מ</span>
+                            <span>פלדה כחולה</span>
+                        </div>
+                        <span class="price">₪2,100</span>
+                        <button class="add-to-cart">הוסף לעגלה</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>TEMPUS - מסע בזמן</h2>
+                    <p>TEMPUS הוקמה ב-2015 כדי להביא שעונים ייחודיים לשוק הישראלי. כל שעון נבחר בקפדנות ויוצג עם סיפור משלו. אנחנו מאמינים שהזמן הוא אומנות, והשעון שלך צריך להשקף את הסגנון שלך.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="number">500+</span>
+                            <span class="label">לקוחות מרוצים</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">100+</span>
+                            <span class="label">מודלים</span>
+                        </div>
+                        <div class="stat">
+                            <span class="number">9</span>
+                            <span class="label">שנות ניסיון</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="pattern-box"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>צור קשר עמנו</h2>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="שם" required>
+                    <input type="email" placeholder="דוא\"ל" required>
+                    <input type="phone" placeholder="טלפון" required>
+                    <textarea placeholder="ההודעה שלך..."></textarea>
+                    <button type="submit" class="cta-button">שלח הודעה</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <p>תל אביב, ישראל</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📞</span>
+                        <p>03-123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">✉️</span>
+                        <p>info@tempus.com</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">🕐</span>
+                        <p>ראשון-חמישי: 10:00-19:00<br>שישי: 10:00-14:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 TEMPUS - חנות שעונים יוקרה. כל הזכויות שמורות.</p>
+            <div class="social-links">
+                <a href="#">פייסבוק</a>
+                <a href="#">אינסטגרם</a>
+                <a href="#">טוויטר</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
